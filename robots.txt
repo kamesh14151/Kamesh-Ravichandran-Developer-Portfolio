@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.aiavengers.dev/sitemap.xml
+Sitemap: https://kamesh.aiavengers.dev/sitemap.xml
